@@ -17,6 +17,19 @@ With two Executors working in parallel and an Architect chatting with the Human,
    - `ntk`, **Need to know**: a fact, result or risk, written as `what | why it matters`.
 4. **Two columns.** A reader turns the stream into the roadmap. Its first panel, above everything else, is two columns side by side: **Need to do** on the left, **Need to know** on the right. The Human reads only these two columns.
 
+## Example: a pizza ordering site
+
+The Human wants an online ordering site for a pizzeria. The Architect queues `0011 checkout` and `0012 menu page`.
+
+```text
+09:02  slot1  0012  menu page tests 3/5, failed 0
+09:03  slot2  0011  review 0011 checkout: PASS
+09:04  c      chat  ntk Checkout is live | customers can pay online
+09:05  slot1  0012  ntd Type yes in Slot 1's thread | the menu goes live
+```
+
+Slot 1 builds the menu while Slot 2 reviews the other slot's finished work. The Human opens the roadmap and sees one red card under **Need to do** ("type yes in Slot 1's thread") and one blue card under **Need to know** ("Checkout is live"). They type yes in Slot 1's thread, the card disappears, and nothing else asked for their attention.
+
 ## Rules
 
 - **A card is the only way to ask or tell the Human.** A question without a Need to do card hasn't been asked; a fact without a Need to know card hasn't been told. The chat may repeat a card, never carry it alone.

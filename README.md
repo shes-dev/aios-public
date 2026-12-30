@@ -246,6 +246,14 @@ More detail: [protocol/TOPOLOGY.md](protocol/TOPOLOGY.md), [protocol/BOOTSTRAP.m
 
 Claude Code is one concrete tested path (including sequential Architect → Executor → Reviewer in one session). See [protocol/BOOTSTRAP.md](protocol/BOOTSTRAP.md). It does not define AIOS.
 
+## Working with several agents (proposed)
+
+Two Executor slots and one coordinator chat can all write into one log stream, and the Human reads only two columns taken out of it: **Need to do** and **Need to know**.
+
+![Two slots and the coordinator chat feed one log stream, shown to the Human as two columns](docs/diagrams/two-slots-two-columns.svg)
+
+Details: [protocol/TWO_COLUMNS.md](protocol/TWO_COLUMNS.md).
+
 ## Human authority
 
 The Human owns vision, product decisions, and approvals for risky or external actions. Manual Git courier steps between tools are optional mechanics when workspaces are not shared — not the definition of AIOS.
@@ -259,6 +267,7 @@ The Human owns vision, product decisions, and approvals for risky or external ac
 | Agents / ownership | [protocol/AGENTS.md](protocol/AGENTS.md) |
 | Bootstrap | [protocol/BOOTSTRAP.md](protocol/BOOTSTRAP.md) |
 | Topology | [protocol/TOPOLOGY.md](protocol/TOPOLOGY.md) |
+| Two slots, one stream, two columns (proposed) | [protocol/TWO_COLUMNS.md](protocol/TWO_COLUMNS.md) |
 | Operator guide | [protocol/README.md](protocol/README.md) |
 | Empty-builder git sequence | [protocol/examples/INIT_EXISTING_PROJECT.prompt.example.md](protocol/examples/INIT_EXISTING_PROJECT.prompt.example.md) |
 

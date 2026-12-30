@@ -2,7 +2,7 @@
 
 A proposed, optional way to run AIOS with several agents at once without making the Human follow several chats.
 
-![Two Executor slots and the coordinator chat write into one log stream; the roadmap's first panel shows it as two columns, Need to do and Need to know](../docs/diagrams/two-slots-two-columns.svg)
+![Two Executor slots and the coordinator chat write into one log stream; the roadmap's first panel shows it as two columns, Need to do and Need to know](diagrams/two-slots-two-columns.svg)
 
 ## The problem
 

@@ -250,7 +250,7 @@ Claude Code is one concrete tested path (including sequential Architect → Exec
 
 Two Executor slots and one coordinator chat can all write into one log stream, and the Human reads only two columns taken out of it: **Need to do** and **Need to know**.
 
-![Two slots and the coordinator chat feed one log stream, shown to the Human as two columns](docs/diagrams/two-slots-two-columns.svg)
+![Two slots and the coordinator chat feed one log stream, shown to the Human as two columns](protocol/diagrams/two-slots-two-columns.svg)
 
 Details: [protocol/TWO_COLUMNS.md](protocol/TWO_COLUMNS.md).
 
